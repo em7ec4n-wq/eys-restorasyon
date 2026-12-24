@@ -18,13 +18,13 @@ export default function TeklifAlPage() {
         subtitle="Küvet boyama, mastik uygulaması veya mermer silim cila talebinizi paylaşın; en kısa sürede dönüş yapalım."
         breadcrumbs={[{ label: 'Teklif Al' }]}
       />
-      <section className="py-12 lg:py-16 bg-[#F7FBFD]">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-10">
+      <section className="py-12 lg:py-16 bg-[#FAF8F4]">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-8">
               <QuoteForm />
             </div>
-            <aside className="lg:col-span-4 bg-[#102D45] text-white rounded-[16px] p-6 sm:p-7 space-y-5">
+            <aside className="lg:col-span-4 bg-[#161514] text-[#FAF8F4] rounded-sm border border-[#B88B4A]/30 p-6 sm:p-7 space-y-5">
               <h2 className="font-serif font-bold text-2xl">Hızlı İletişim</h2>
               <p className="text-sm text-white/80 leading-relaxed">
                 Küvetinizin veya mermer zemininizin fotoğrafını WhatsApp&apos;tan göndererek aynı

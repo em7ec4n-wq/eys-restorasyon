@@ -1,24 +1,22 @@
 import React from 'react';
-import { HeroSlider } from '@/components/HeroSlider';
-import { TrustStrip } from '@/components/TrustStrip';
+import { ArchitecturalHero } from '@/components/ArchitecturalHero';
+import { EditorialServices } from '@/components/EditorialServices';
+import { RealVideoShowcase } from '@/components/RealVideoShowcase';
+import { RealBeforeAfterSection } from '@/components/RealBeforeAfterSection';
+import { RealPhotoGallery } from '@/components/RealPhotoGallery';
 import { ServiceFinder } from '@/components/ServiceFinder';
-import { ServiceWindowsCards } from '@/components/ServiceWindowsCards';
-import { BeforeAfterSection } from '@/components/BeforeAfterSection';
-import { SpaceSolutionsSection } from '@/components/SpaceSolutionsSection';
-import { ProcessSection } from '@/components/ProcessSection';
 import { FaqSection } from '@/components/FaqSection';
 import { QuoteBanner } from '@/components/QuoteBanner';
 
 export default function HomePage() {
   return (
     <>
-      <HeroSlider />
-      <TrustStrip />
+      <ArchitecturalHero />
+      <EditorialServices />
+      <RealVideoShowcase />
+      <RealBeforeAfterSection />
+      <RealPhotoGallery />
       <ServiceFinder />
-      <ServiceWindowsCards />
-      <BeforeAfterSection />
-      <SpaceSolutionsSection />
-      <ProcessSection />
       <FaqSection />
       <QuoteBanner />
     </>

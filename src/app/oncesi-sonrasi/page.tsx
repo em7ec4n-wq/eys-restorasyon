@@ -1,26 +1,24 @@
 import type { Metadata } from 'next';
 import { PageHeader } from '@/components/PageHeader';
-import { BeforeAfterSection } from '@/components/BeforeAfterSection';
-import { ServiceWindowsCards } from '@/components/ServiceWindowsCards';
+import { RealBeforeAfterSection } from '@/components/RealBeforeAfterSection';
+import { RealPhotoGallery } from '@/components/RealPhotoGallery';
 import { QuoteBanner } from '@/components/QuoteBanner';
 
 export const metadata: Metadata = {
   title: 'Öncesi ve Sonrası | EYS Restorasyon',
-  description: 'Küvet boyama, mastik uygulaması ve mermer silim cila öncesi ve sonrası karşılaştırmaları.',
+  description: 'Küvet boyama, mastik uygulaması ve mermer silim cila gerçek öncesi ve sonrası fotoğrafları.',
 };
 
 export default function OncesiSonrasiPage() {
   return (
     <>
       <PageHeader
-        title="Öncesi ve Sonrası"
-        subtitle="Kırmadan dökmeden gerçekleştirdiğimiz küvet boyama, mastik ve mermer yenileme dönüşümleri."
-        breadcrumbs={[{ label: 'Öncesi ve Sonrası' }]}
+        title="Gerçek Öncesi & Sonrası"
+        subtitle="Sahada gerçekleştirdiğimiz küvet boyama, mastik yenileme ve mermer silim cila uygulamalarından gerçek karşılaştırmalar."
+        breadcrumbs={[{ label: 'Öncesi & Sonrası' }]}
       />
-      <BeforeAfterSection />
-      <div className="pt-4">
-        <ServiceWindowsCards />
-      </div>
+      <RealBeforeAfterSection />
+      <RealPhotoGallery />
       <QuoteBanner />
     </>
   );

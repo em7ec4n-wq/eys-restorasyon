@@ -1,32 +1,32 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Playfair_Display } from 'next/font/google';
+import { Plus_Jakarta_Sans, Cormorant_Garamond } from 'next/font/google';
 import './globals.css';
 import { SiteStoreProvider } from '@/lib/store';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { WhatsAppFloatingButton } from '@/components/WhatsAppFloatingButton';
 
-const inter = Inter({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin', 'latin-ext'],
   weight: ['400', '500', '600', '700'],
-  variable: '--font-inter',
+  variable: '--font-jakarta',
   display: 'swap',
 });
 
-const playfair = Playfair_Display({
+const cormorant = Cormorant_Garamond({
   subsets: ['latin', 'latin-ext'],
-  weight: ['600', '700', '800'],
-  variable: '--font-playfair',
+  weight: ['500', '600', '700'],
+  variable: '--font-cormorant',
   display: 'swap',
 });
 
 export const metadata: Metadata = {
   title: {
-    default: 'EYS Restorasyon | Küvet Boyama, Mastik Uygulama ve Mermer Silim Cila',
+    default: 'EYS Restorasyon | Küvet Boyama, Mastik Uygulama & Mermer Silim Cila',
     template: '%s | EYS Restorasyon',
   },
   description:
-    'EYS Restorasyon (EYS Boya Mermercilik Ltd. Şti.) — Antalya ve Türkiye genelinde kırmadan dökmeden yerinde küvet boyama, antibakteriyel mastik uygulaması ve profesyonel mermer silim cila hizmetleri.',
+    'EYS Restorasyon (EYS Boya Mermercilik Ltd. Şti.) — Antalya ve Türkiye genelinde kırmadan dökmeden yerinde küvet boyama, antibakteriyel mastik uygulaması ve elmas mermer silim cila.',
   keywords: [
     'EYS Restorasyon',
     'küvet boyama',
@@ -35,18 +35,13 @@ export const metadata: Metadata = {
     'akrilik küvet boyama',
     'duş teknesi boyama',
     'jakuzi boyama',
-    'banyo yenileme kırmadan',
     'mastik uygulama',
     'küvet silikon yenileme',
     'duşakabin mastik',
-    'antibakteriyel mastik uygulaması',
     'mermer silim cila',
     'antalya mermer silim',
     'otel mermer parlatma',
     'kristalize mermer cila',
-    'traverten silim',
-    'bathtub refinishing antalya',
-    'marble polishing antalya',
   ],
   robots: { index: true, follow: true },
 };
@@ -54,13 +49,13 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#102D45',
+  themeColor: '#161514',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="tr" className={`${inter.variable} ${playfair.variable}`}>
-      <body className="min-h-screen flex flex-col bg-white text-[#102D45] antialiased">
+    <html lang="tr" className={`${jakarta.variable} ${cormorant.variable}`}>
+      <body className="min-h-screen flex flex-col bg-[#FAF8F4] text-[#161514] antialiased">
         <SiteStoreProvider>
           <Header />
           <main className="flex-1">{children}</main>

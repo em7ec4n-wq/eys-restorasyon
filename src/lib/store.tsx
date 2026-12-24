@@ -4,22 +4,15 @@ import React, { createContext, useContext, useEffect, useState, useCallback } fr
 import {
   INITIAL_SITE_DATA,
   SiteData,
-  HeroSlide,
-  BeforeAfterItem,
   QuoteRequest,
   SiteSettings,
 } from '@/data/initialData';
 
-const STORAGE_KEY = 'eys_restorasyon_site_data_v1';
+const STORAGE_KEY = 'eys_restorasyon_real_v2';
 
 interface SiteStoreContextValue {
   data: SiteData;
   updateSettings: (partial: Partial<SiteSettings>) => void;
-  addSlide: (slide: HeroSlide) => void;
-  updateSlide: (id: string, partial: Partial<HeroSlide>) => void;
-  deleteSlide: (id: string) => void;
-  addBeforeAfter: (item: BeforeAfterItem) => void;
-  deleteBeforeAfter: (id: string) => void;
   addQuote: (quote: Omit<QuoteRequest, 'id' | 'createdAt' | 'status'>) => QuoteRequest;
   updateQuoteStatus: (id: string, status: QuoteRequest['status']) => void;
   deleteQuote: (id: string) => void;
@@ -66,50 +59,6 @@ export function SiteStoreProvider({ children }: { children: React.ReactNode }) {
   const updateSettings = useCallback(
     (partial: Partial<SiteSettings>) => {
       persist((prev) => ({ ...prev, settings: { ...prev.settings, ...partial } }));
-    },
-    [persist]
-  );
-
-  const addSlide = useCallback(
-    (slide: HeroSlide) => {
-      persist((prev) => ({ ...prev, heroSlides: [...prev.heroSlides, slide] }));
-    },
-    [persist]
-  );
-
-  const updateSlide = useCallback(
-    (id: string, partial: Partial<HeroSlide>) => {
-      persist((prev) => ({
-        ...prev,
-        heroSlides: prev.heroSlides.map((s) => (s.id === id ? { ...s, ...partial } : s)),
-      }));
-    },
-    [persist]
-  );
-
-  const deleteSlide = useCallback(
-    (id: string) => {
-      persist((prev) => ({
-        ...prev,
-        heroSlides: prev.heroSlides.filter((s) => s.id !== id),
-      }));
-    },
-    [persist]
-  );
-
-  const addBeforeAfter = useCallback(
-    (item: BeforeAfterItem) => {
-      persist((prev) => ({ ...prev, beforeAfterItems: [item, ...prev.beforeAfterItems] }));
-    },
-    [persist]
-  );
-
-  const deleteBeforeAfter = useCallback(
-    (id: string) => {
-      persist((prev) => ({
-        ...prev,
-        beforeAfterItems: prev.beforeAfterItems.filter((b) => b.id !== id),
-      }));
     },
     [persist]
   );
@@ -170,11 +119,6 @@ export function SiteStoreProvider({ children }: { children: React.ReactNode }) {
       value={{
         data,
         updateSettings,
-        addSlide,
-        updateSlide,
-        deleteSlide,
-        addBeforeAfter,
-        deleteBeforeAfter,
         addQuote,
         updateQuoteStatus,
         deleteQuote,

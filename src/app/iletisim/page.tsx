@@ -22,10 +22,10 @@ export default function IletisimPage() {
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             <div className="lg:col-span-5">
-              <div className="bg-gradient-to-br from-[#E5F5F7] to-[#F3FAFB] border border-[#00A9B5]/20 rounded-[16px] p-6 space-y-5">
+              <div className="bg-[#F2ECE4] border border-[#161514]/12 rounded-sm p-6 space-y-5">
                 <div>
-                  <h2 className="font-serif font-bold text-2xl text-[#102D45]">Firma &amp; İletişim Bilgileri</h2>
-                  <p className="text-xs font-semibold text-[#00A9B5] mt-1">{settings.brandName}</p>
+                  <h2 className="font-serif font-semibold text-2xl text-[#161514]">Firma &amp; İletişim Bilgileri</h2>
+                  <p className="text-xs font-bold uppercase tracking-widest text-[#B88B4A] mt-1">{settings.brandName}</p>
                 </div>
 
                 <div className="space-y-4 text-sm text-[#102D45]">

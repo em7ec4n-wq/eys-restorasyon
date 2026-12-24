@@ -194,7 +194,7 @@ Açıklama: ${notes || '-'}`;
       <div className="flex flex-col sm:flex-row items-center gap-3 pt-2">
         <button
           type="submit"
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#FFDD00] text-[#102D45] font-semibold text-sm hover:bg-[#F2D000] transition-colors cursor-pointer"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-sm bg-[#161514] text-[#D4B07A] font-bold text-sm uppercase tracking-wider hover:bg-[#B88B4A] hover:text-[#161514] transition-colors cursor-pointer"
         >
           <Send className="w-4 h-4" />
           <span>Teklif Talebini Gönder</span>
@@ -204,7 +204,7 @@ Açıklama: ${notes || '-'}`;
           href={buildWhatsAppUrl(whatsappSummary)}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-[#00A9B5] text-[#102D45] font-medium text-sm hover:bg-[#E5F5F7] transition-colors"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm border border-[#161514]/20 text-[#161514] font-semibold text-sm hover:border-[#B88B4A] transition-colors"
         >
           <MessageCircle className="w-4 h-4 text-[#25D366]" />
           <span>WhatsApp ile Gönder</span>
