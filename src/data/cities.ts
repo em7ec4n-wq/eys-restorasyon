@@ -17,6 +17,7 @@ export const SERVICE_TYPES = [
   { value: 'Küvet Boyama & Yenileme', label: 'Küvet Boyama', slug: 'kuvet-boyama' },
   { value: 'Mastik Uygulama', label: 'Mastik Uygulama', slug: 'mastik-uygulama' },
   { value: 'Mermer Silim & Cila', label: 'Mermer Silim & Cila', slug: 'mermer-silim-cila' },
+  { value: 'Kompozit Panel Boyama', label: 'Kompozit Panel Boyama', slug: 'kompozit-panel-boyama' },
 ] as const;
 
 export const SPACE_TYPES = [

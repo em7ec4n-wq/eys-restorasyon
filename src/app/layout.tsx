@@ -42,6 +42,10 @@ export const metadata: Metadata = {
     'antalya mermer silim',
     'otel mermer parlatma',
     'kristalize mermer cila',
+    'kompozit panel boyama',
+    'alüminyum kompozit boyama',
+    'dış cephe kompozit boyama',
+    'püskürtmeli boya sistemleri',
   ],
   robots: { index: true, follow: true },
 };

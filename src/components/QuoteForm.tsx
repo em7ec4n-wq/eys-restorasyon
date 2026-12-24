@@ -9,8 +9,9 @@ const SERVICE_OPTIONS = [
   'Küvet Boyama & Yenileme',
   'Mastik Uygulama (Küvet / Duşakabin / Islak Zemin)',
   'Mermer Silim & Kristalize Cila',
+  'Kompozit Panel Boyama (Dış Cephe / Bina)',
   'Otel Toplu Oda Bakım & Restorasyon',
-  'Diğer Yüzey Yenileme Talebi',
+  'Diğer Püskürtmeli Boya / Yüzey Yenileme Talebi',
 ];
 
 export function QuoteForm({ defaultService = '' }: { defaultService?: string }) {

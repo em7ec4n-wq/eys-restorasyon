@@ -8,7 +8,12 @@ import { useSiteStore } from '@/lib/store';
 import { PageHeader } from './PageHeader';
 import { QuoteBanner } from './QuoteBanner';
 
-const ALL_SLUGS: ServiceSlug[] = ['kuvet-boyama', 'mastik-uygulama', 'mermer-silim-cila'];
+const ALL_SLUGS: ServiceSlug[] = [
+  'kuvet-boyama',
+  'mastik-uygulama',
+  'mermer-silim-cila',
+  'kompozit-panel-boyama',
+];
 
 export function ServiceDetailPageContent({ slug }: { slug: ServiceSlug }) {
   const service = SERVICES_META[slug];

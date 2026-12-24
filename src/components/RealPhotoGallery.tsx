@@ -4,7 +4,13 @@ import React, { useState } from 'react';
 import { X, Maximize2, Camera } from 'lucide-react';
 import { REAL_GALLERY, RealGalleryPhoto } from '@/data/initialData';
 
-const TABS = ['Tümü', 'Küvet & Jakuzi', 'Mastik Uygulama', 'Mermer Silim & Cila'] as const;
+const TABS = [
+  'Tümü',
+  'Küvet & Jakuzi',
+  'Mastik Uygulama',
+  'Mermer Silim & Cila',
+  'Kompozit Panel Boyama',
+] as const;
 
 export function RealPhotoGallery() {
   const [selectedTab, setSelectedTab] = useState<(typeof TABS)[number]>('Tümü');

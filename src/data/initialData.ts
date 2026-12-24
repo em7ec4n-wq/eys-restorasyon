@@ -1,4 +1,8 @@
-export type ServiceSlug = 'kuvet-boyama' | 'mastik-uygulama' | 'mermer-silim-cila';
+export type ServiceSlug =
+  | 'kuvet-boyama'
+  | 'mastik-uygulama'
+  | 'mermer-silim-cila'
+  | 'kompozit-panel-boyama';
 
 export type PublishStatus = 'published' | 'draft';
 
@@ -24,7 +28,11 @@ export interface ServiceDetail {
 export interface RealVideoItem {
   id: string;
   title: string;
-  category: 'Küvet Boyama' | 'Mastik Uygulama' | 'Mermer Silim & Cila';
+  category:
+    | 'Küvet Boyama'
+    | 'Mastik Uygulama'
+    | 'Mermer Silim & Cila'
+    | 'Kompozit Panel Boyama';
   description: string;
   src: string;
   poster: string;
@@ -34,7 +42,11 @@ export interface RealGalleryPhoto {
   id: string;
   src: string;
   title: string;
-  category: 'Küvet & Jakuzi' | 'Mastik Uygulama' | 'Mermer Silim & Cila';
+  category:
+    | 'Küvet & Jakuzi'
+    | 'Mastik Uygulama'
+    | 'Mermer Silim & Cila'
+    | 'Kompozit Panel Boyama';
 }
 
 export interface QuoteRequest {
@@ -127,6 +139,30 @@ export const REAL_VIDEOS: RealVideoItem[] = [
     src: '/media/videos/dus-teknesi-bitis.mp4',
     poster: '/media/videos/dus-teknesi-bitis.jpg',
   },
+  {
+    id: 'vid-7',
+    title: 'Kompozit Panel Püskürtmeli Boyama',
+    category: 'Kompozit Panel Boyama',
+    description: 'Dış cephe alüminyum kompozit panellerde püskürtmeli boya sistemleriyle yenileme.',
+    src: '/media/videos/kompozit-vid-7.mp4',
+    poster: '/media/videos/kompozit-vid-7.jpg',
+  },
+  {
+    id: 'vid-8',
+    title: 'Otel Cephesi Kompozit Yenileme Finali',
+    category: 'Kompozit Panel Boyama',
+    description: 'Püskürtmeli cephe boyası sonrası modern ve tertemiz görünüme kavuşan otel dış cephesi.',
+    src: '/media/videos/kompozit-vid-4.mp4',
+    poster: '/media/videos/kompozit-vid-4.jpg',
+  },
+  {
+    id: 'vid-9',
+    title: 'Çok Katlı Bina Kompozit Boya Uygulaması',
+    category: 'Kompozit Panel Boyama',
+    description: 'İskele kurulumu ile çok katlı bina dış cephe kompozit panel boyama çalışması.',
+    src: '/media/videos/kompozit-vid-6.mp4',
+    poster: '/media/videos/kompozit-vid-6.jpg',
+  },
 ];
 
 export const REAL_GALLERY: RealGalleryPhoto[] = [
@@ -148,6 +184,11 @@ export const REAL_GALLERY: RealGalleryPhoto[] = [
   { id: 'g-16', src: '/media/photos/mermer-tezgah-oncesi-sonrasi.jpg', title: 'Mermer Tezgah Ayna Parlatma', category: 'Mermer Silim & Cila' },
   { id: 'g-17', src: '/media/photos/mermer-lavabo-oncesi-sonrasi.jpg', title: 'Mermer Banyo Lavabo Silim & Cila', category: 'Mermer Silim & Cila' },
   { id: 'g-18', src: '/media/photos/mermer-zemin-oncesi-sonrasi-2.jpg', title: 'Koridor Mermer Parlatma Öncesi / Sonrası', category: 'Mermer Silim & Cila' },
+  { id: 'g-19', src: '/media/photos/kompozit-1.jpg', title: 'Ticari Bina Kompozit Panel Boyama', category: 'Kompozit Panel Boyama' },
+  { id: 'g-20', src: '/media/photos/kompozit-2.jpg', title: 'Dış Cephe Kompozit Yenileme', category: 'Kompozit Panel Boyama' },
+  { id: 'g-21', src: '/media/photos/kompozit-3.jpg', title: 'Showroom Cephe Kompozit Boyama', category: 'Kompozit Panel Boyama' },
+  { id: 'g-22', src: '/media/photos/kompozit-4.jpg', title: 'Endüstriyel Tesis Cephe Yenileme', category: 'Kompozit Panel Boyama' },
+  { id: 'g-23', src: '/media/photos/kompozit-5.jpg', title: 'Kurumsal Bina Kompozit Panel Uygulaması', category: 'Kompozit Panel Boyama' },
 ];
 
 export const SERVICES_META: Record<ServiceSlug, ServiceDetail> = {
@@ -290,12 +331,59 @@ export const SERVICES_META: Record<ServiceSlug, ServiceDetail> = {
     seoDescription:
       'Antalya ve Türkiye genelinde otel lobisi, villa ve konutlar için elmas mermer silim ve kristalize cila. Gerçek uygulama videoları — EYS Restorasyon.',
   },
+  'kompozit-panel-boyama': {
+    slug: 'kompozit-panel-boyama',
+    number: '04',
+    title: 'Kompozit Panel Boyama',
+    shortTitle: 'Kompozit Panel Boyama',
+    badge: 'Püskürtmeli Boya Sistemleri • Dış Cephe Yenileme',
+    tagline: 'Bina, Otel, Fabrika & Showroom Kompozit Cephe Boyama',
+    description:
+      'Güneşten solmuş, matlaşmış veya kurumsal rengi değişecek alüminyum kompozit panelleri sökmeden, yüksek tutunmalı püskürtmeli boya sistemleriyle ilk günkü gibi yeniliyoruz.',
+    longDescription:
+      'Püskürtmeli boya sistemleri uzmanlığımızla otel dış cepheleri, showroomlar, ticari binalar ve sanayi tesislerindeki kompozit panelleri yüksek söküm-montaj maliyetlerine gerek kalmadan yerinde boyuyoruz. Boyanabilir her yüzeyde UV dayanımlı, homojen ve uzun ömürlü sonuçlar teslim ediyoruz.',
+    image: '/media/photos/kompozit-2.jpg',
+    gallery: [
+      '/media/photos/kompozit-1.jpg',
+      '/media/photos/kompozit-2.jpg',
+      '/media/photos/kompozit-3.jpg',
+      '/media/photos/kompozit-4.jpg',
+      '/media/photos/kompozit-5.jpg',
+      '/media/videos/kompozit-vid-7.jpg',
+    ],
+    video: {
+      src: '/media/videos/kompozit-vid-7.mp4',
+      poster: '/media/videos/kompozit-vid-7.jpg',
+      title: 'Dış Cephe Kompozit Panel Püskürtmeli Boyama Videosu',
+    },
+    highlights: [
+      'Kompozit panelleri sökmeden, yerinde püskürtmeli boya ile ekonomik yenileme',
+      'Güneş (UV) ve dış hava koşullarına dayanıklı profesyonel cephe boya sistemleri',
+      'Kurumsal renk değişimi, otel, plaza, fabrika ve showroom cephe uygulamaları',
+      'İskele ve tam maskeleme ile cam ve doğramalara zarar vermeden temiz işçilik',
+    ],
+    applications: [
+      'Otel & Plaza Dış Cephe Kompozit Boyama',
+      'Showroom & Mağaza Cephe Renk Değişimi',
+      'Fabrika & Sanayi Tesisi Panel Yenileme',
+      'Boyanabilir Her Yüzeyde Püskürtmeli Uygulama',
+    ],
+    processSteps: [
+      { title: 'Cephe Analizi & Maskeleme', desc: 'Cam, doğrama ve çevre yüzeyler özenle maskelenir.' },
+      { title: 'Yüzey Temizliği & Matlaştırma', desc: 'Kompozit paneller yağ, toz ve oksidasyondan arındırılır.' },
+      { title: 'Astar & Püskürtmeli Boya', desc: 'Yüksek tutunmalı astar ve UV dayanımlı püskürtmeli son kat uygulanır.' },
+      { title: 'Kalite Kontrol & Teslimat', desc: 'Homojen parlaklık ve renk kontrolü sonrası cephe teslim edilir.' },
+    ],
+    seoTitle: 'Kompozit Panel Boyama | Püskürtmeli Boya Sistemleri — EYS Restorasyon',
+    seoDescription:
+      'Otel, showroom, fabrika ve bina dış cephe kompozit panel boyama. Püskürtmeli boya sistemleri ile boyanabilir her yüzeyde profesyonel uygulama — EYS Restorasyon.',
+  },
 };
 
 export const INITIAL_SITE_DATA: SiteData = {
   settings: {
     brandName: 'EYS Restorasyon',
-    slogan: 'Küvet, mastik ve mermer yüzeylerde ustalıkla yenileme.',
+    slogan: 'Püskürtmeli Boya Sistemleri — Boyanabilir her yüzeyde profesyonel uygulama hizmetleri.',
     whatsappNumber: '905519988189',
     phoneDisplay: '0551 998 81 89',
     email: 'eysboya@gmail.com',

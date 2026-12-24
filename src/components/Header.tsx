@@ -9,9 +9,9 @@ import { useSiteStore } from '@/lib/store';
 const NAV_ITEMS = [
   { label: 'Ana Sayfa', href: '/' },
   { label: 'Küvet Boyama', href: '/hizmetler/kuvet-boyama' },
-  { label: 'Mastik Uygulama', href: '/hizmetler/mastik-uygulama' },
-  { label: 'Mermer Silim & Cila', href: '/hizmetler/mermer-silim-cila' },
-  { label: 'Öncesi & Sonrası', href: '/oncesi-sonrasi' },
+  { label: 'Mastik', href: '/hizmetler/mastik-uygulama' },
+  { label: 'Mermer Cila', href: '/hizmetler/mermer-silim-cila' },
+  { label: 'Kompozit Boyama', href: '/hizmetler/kompozit-panel-boyama' },
   { label: 'İletişim', href: '/iletisim' },
 ];
 
@@ -36,11 +36,11 @@ export function EysLogo({ light = false }: { light?: boolean }) {
           EYS RESTORASYON
         </span>
         <span
-          className={`block mt-1 text-[9.5px] font-semibold tracking-[0.18em] uppercase ${
+          className={`block mt-1 text-[9.5px] font-semibold tracking-[0.16em] uppercase ${
             light ? 'text-[#D4B07A]' : 'text-[#8C6A38]'
           }`}
         >
-          Küvet • Mastik • Mermer Cila
+          Püskürtmeli Boya Sistemleri
         </span>
       </div>
     </div>

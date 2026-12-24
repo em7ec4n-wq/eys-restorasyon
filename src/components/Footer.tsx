@@ -63,6 +63,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/hizmetler/kompozit-panel-boyama" className="hover:text-[#D4B07A] transition-colors">
+                  04. Kompozit Panel Boyama
+                </Link>
+              </li>
+              <li>
                 <Link href="/oncesi-sonrasi" className="hover:text-[#D4B07A] transition-colors">
                   Öncesi &amp; Sonrası
                 </Link>

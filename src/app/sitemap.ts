@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/hizmetler/kuvet-boyama',
     '/hizmetler/mastik-uygulama',
     '/hizmetler/mermer-silim-cila',
+    '/hizmetler/kompozit-panel-boyama',
     '/oncesi-sonrasi',
     '/hakkimizda',
     '/teklif-al',

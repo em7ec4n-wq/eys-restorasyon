@@ -29,25 +29,25 @@ export function ArchitecturalHero() {
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-sm bg-[#23211E] border border-[#B88B4A]/35 text-[#D4B07A] text-[11px] font-semibold tracking-[0.16em] uppercase">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D4B07A]" />
-              <span>%100 Gerçek Saha Uygulamaları • Antalya</span>
+              <span>Püskürtmeli Boya Sistemleri • Antalya</span>
             </div>
 
-            <h1 className="font-serif font-semibold text-[42px] sm:text-[54px] xl:text-[64px] leading-[1.05] tracking-[-0.01em] text-[#FAF8F4]">
-              Kırmadan, dökmeden{' '}
-              <span className="italic text-[#D4B07A]">küvet, mastik</span> ve{' '}
-              <span className="italic text-[#D4B07A]">mermer</span> restorasyonu.
+            <h1 className="font-serif font-semibold text-[40px] sm:text-[52px] xl:text-[60px] leading-[1.06] tracking-[-0.01em] text-[#FAF8F4]">
+              Boyanabilir <span className="italic text-[#D4B07A]">her yüzeyde</span> profesyonel
+              uygulama hizmetleri.
             </h1>
 
             <p className="text-[15.5px] lg:text-[17px] text-[#FAF8F4]/78 leading-relaxed max-w-xl">
-              Otel, villa ve konutlarda yıpranmış küvet ve jakuzileri yerinde püskürtmeli boya ile
-              yeniliyor; banyolara antibakteriyel mastik çekiyor, mermer zeminlere elmas silim ve
-              kristalize cila ile ayna parlaklığı kazandırıyoruz.
+              Püskürtmeli boya sistemlerimizle kırmadan küvet ve jakuzi boyama, dış cephe kompozit
+              panel boyama, antibakteriyel mastik uygulaması ve elmas mermer silim &amp; cila
+              çözümleri.
             </p>
 
             {/* Trust Checkpoints */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+            <div className="grid grid-cols-2 gap-2.5 pt-1">
               {[
-                'Fayans Kırmadan Yenileme',
+                'Küvet & Jakuzi Boyama',
+                'Kompozit Panel Boyama',
                 'Bantlamalı Keskin Mastik',
                 'Elmas Mermer Silim & Cila',
               ].map((pt) => (

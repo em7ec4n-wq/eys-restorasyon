@@ -5,7 +5,12 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { SERVICES_META, ServiceSlug } from '@/data/initialData';
 
-const ORDER: ServiceSlug[] = ['kuvet-boyama', 'mastik-uygulama', 'mermer-silim-cila'];
+const ORDER: ServiceSlug[] = [
+  'kuvet-boyama',
+  'mastik-uygulama',
+  'mermer-silim-cila',
+  'kompozit-panel-boyama',
+];
 
 export function EditorialServices() {
   return (
@@ -14,19 +19,19 @@ export function EditorialServices() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#161514]/12">
           <div>
             <span className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#B88B4A]">
-              Uzmanlık Alanlarımız
+              Püskürtmeli Boya Sistemleri &amp; Restorasyon
             </span>
             <h2 className="mt-2 font-serif font-semibold text-[34px] sm:text-[44px] text-[#161514] leading-tight">
-              Üç Ayrı Pencere, Tek Ustalık.
+              Dört Ayrı Pencere, Tek Ustalık.
             </h2>
           </div>
           <p className="text-[15px] text-[#57534E] max-w-md leading-relaxed">
-            Küvet boyama, mastik uygulaması ve mermer silim cila hizmetlerimizi kendi gerçek saha
-            fotoğraf ve videolarımızla inceleyin.
+            Küvet boyama, mastik uygulaması, mermer silim cila ve kompozit panel boyama
+            hizmetlerimizi gerçek saha fotoğraf ve videolarımızla inceleyin.
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-7">
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {ORDER.map((slug) => {
             const srv = SERVICES_META[slug];
             return (
