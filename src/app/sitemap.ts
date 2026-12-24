@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://eys-restorasyon.onizlememerkezi.com';
+  const base = 'https://kuvetboyama.com';
   const routes = [
     '',
     '/hizmetler/kuvet-boyama',

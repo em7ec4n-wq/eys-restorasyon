@@ -5,6 +5,6 @@ export const dynamic = 'force-static';
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: '*', allow: '/', disallow: ['/admin/'] },
-    sitemap: 'https://eys-restorasyon.onizlememerkezi.com/sitemap.xml',
+    sitemap: 'https://kuvetboyama.com/sitemap.xml',
   };
 }
